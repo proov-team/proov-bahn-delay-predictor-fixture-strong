@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Secrets: never commit API keys for your LLM / AI-agent provider
+.env
+.env.*
+secrets.json
+
+# Large raw data: the full dataset does not belong in git (see data/SOURCES.md)
+data/raw/*.csv
+data/raw/*.parquet
+!data/raw/.gitkeep
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
+
+# NOTE: do NOT ignore data/processed/ or models/. A small processed slice and your
+# trained model artifact are EVIDENCE the grader reads. Commit them (keep them small).

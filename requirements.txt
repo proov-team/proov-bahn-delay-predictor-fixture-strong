@@ -1,0 +1,17 @@
+# Bahn Delay Predictor: Python dependencies
+#
+# These cover LOAD/CLEAN, FEATURES, TRAIN, EVALUATE, and testing. Add whatever your AI
+# coding agent's SDK requires if you drive any step through an LLM client.
+
+pandas>=2.2              # data loading + cleaning
+numpy>=1.26               # numeric work under pandas/sklearn
+scikit-learn>=1.4          # classifier, train/test split, metrics
+holidays>=0.47             # deterministic German public-holiday flag (MIT-licensed)
+python-dateutil>=2.9       # robust timestamp parsing for scheduled/actual times
+matplotlib>=3.8            # optional, confusion matrix / feature-importance plots
+joblib>=1.3                # persist the trained model to models/
+pytest>=8.0                # test runner (write some tests, the repo craft criterion checks)
+
+# Optional, uncomment what you use:
+# openai>=1.0             # if you drive any step via an OpenAI-compatible LLM client
+# anthropic>=0.30         # if you drive any step via Claude
